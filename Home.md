@@ -17,5 +17,5 @@ You can find here next ideas:
 
 If you have some questions, feel free to ask or write me please...
 
-Thank you 
-Best Ian
+Thank you   
+Best Ian  
