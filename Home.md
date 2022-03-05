@@ -5,9 +5,9 @@ You can find here next ideas:
 * How to create an html POST form
 * Sending request from Contact model to MainController
 * Store form data to Contact MYSQL table:
-** Name
-** Subject
-** Message
+  * Name
+  * Subject
+  * Message
 * Using @CSRF directive
 * Select the table data and show on Review Page 
 
