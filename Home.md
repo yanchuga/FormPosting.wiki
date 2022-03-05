@@ -3,7 +3,8 @@
 ***
 
 Its a small functionality to have feedback from user on any e-commerce website, landing or Blog 
-<img src="https://leadsbridge.com/wp-content/themes/leadsbridge/img/integration-lg-logos/logo68.png" alt="" style="height: 100px; width:100px;"/> 
+<img src="https://leadsbridge.com/wp-content/themes/leadsbridge/img/integration-lg-logos/logo68.png" alt="" style="height: 100px; width:100px;"/>   
+
 You can find here next ideas:  
 * How to create an html POST form  
 * Sending request from Contact model to MainController  
